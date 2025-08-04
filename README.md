@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Login - HTML, CSS e JavaScript 🤖
 
 Um sistema completo de login e cadastro implementado usando apenas tecnologias front-end (HTML, CSS e JavaScript), com um robô animado interativo!
@@ -153,3 +154,24 @@ Este projeto é livre para uso educacional e pessoal.
 ## 📧 Suporte
 
 Se encontrar algum problema ou tiver sugestões, abra uma issue no repositório.
+
+---
+
+## 📚 Sobre LPP (Lógica de Programação)
+
+Este projeto também serve como material prático para estudos de **Lógica de Programação**, demonstrando conceitos como:
+
+- 🔄 **Estruturas condicionais** (if/else)
+- 🔁 **Loops e iterações** (for, while)
+- 📦 **Funções e métodos**
+- 🗃️ **Manipulação de arrays e objetos**
+- 🎯 **Eventos e interatividade**
+- 💾 **Persistência de dados**
+- 🏗️ **Programação orientada a objetos**
+
+### Conceitos Aplicados:
+- ✅ Validação de dados
+- ✅ Manipulação do DOM
+- ✅ Gerenciamento de estado
+- ✅ Estruturas de controle
+- ✅ Tratamento de eventos
