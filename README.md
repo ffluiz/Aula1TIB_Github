@@ -54,12 +54,14 @@ Um sistema completo de login e cadastro implementado usando apenas tecnologias f
 
 ## 📱 Demo Online
 
-Você pode acessar o projeto em: [Seu GitHub Pages aqui]
+Você pode acessar o projeto em: https://ffluiz.github.io/Aula1TIB_Github/
+
+**Repositório GitHub:** https://github.com/ffluiz/Aula1TIB_Github
 
 ## 📁 Estrutura do Projeto
 
 ```
-sistema-login/
+Aula1TIB_Github/
 ├── .github/
 │   └── copilot-instructions.md    # Instruções para o Copilot
 ├── .gitignore                     # Arquivos ignorados pelo Git
@@ -68,7 +70,9 @@ sistema-login/
 ├── script.js                      # Lógica do sistema
 ├── README.md                      # Este arquivo
 ├── criar-repositorio.bat          # Script para criar repo GitHub
-└── INSTRUCOES-GITHUB.md           # Guia para GitHub
+├── INSTRUCOES-GITHUB.md           # Guia para GitHub
+├── LICENSE                        # Licença MIT
+└── lpp.txt                        # Material de LPP
 ```
 
 ## 🐙 GitHub Repository
