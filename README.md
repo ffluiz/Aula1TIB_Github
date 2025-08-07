@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sistema de Login - HTML, CSS e JavaScript 🤖
 
 Um sistema completo de login e cadastro implementado usando apenas tecnologias front-end (HTML, CSS e JavaScript), com um robô animado interativo!
